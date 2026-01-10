@@ -11,7 +11,7 @@ def bisectionMethod(f, a, b, tol = 1e-6, iterations = 100):
         iter += 1
         c = (a+b)/2
 
-        if c == prev_c or abs(f(c)) <tol:
+        if c == prev_c or abs(f(c)) < tol:
             break
         prev_c = c
 
